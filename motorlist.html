@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width,inital-scale=1.0">
+        <title>Motor List</title>
+        <style>
+            body{
+                background-color: rgb(77, 77, 77);
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+            }
+
+            .text{
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                margin: 0;
+                height: 30vh;
+                color: aliceblue;
+            }
+
+            .buttons{
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                margin: 0;
+                height: 20vh;
+                background-color: black ;
+                padding: 10px 5px;
+                border-radius: 30px;
+                box-shadow: 0 0 20px rgb(61, 18, 18);
+            }
+
+            button{
+                padding: 15px 20px;
+                border-radius: 15px;
+                background-color: rgb(172, 172, 172);
+                box-shadow: 0 0 15px white;
+                transition: transform 0.3s ease, padding 0.3s ease;  
+            }
+
+            button:hover{
+                background-color: rgb(165, 165, 165);
+                cursor: pointer;
+                box-shadow: 0 0 15px rgb(145, 145, 145);
+            }
+            
+            button:active{
+                background-color: rgb(155, 155, 155);
+                transform: scaleX(1,1);
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="text">
+            <h1>Begendigim Motorlar</h1>
+        </div>
+        <div class="buttons">
+            <button id="RZ125X" onclick="Rks()">RKS RZ125X</button>
+            <p></p>
+            <button id="n125" onclick="pulsar()">Pulsar N125</button>
+            <p></p>
+            <button id="jetx" onclick="sym()">Sym Jetx125</button>
+            <P></P>
+            <button id="gsxs" onclick="suzuki()">Suzuki GSXS125</button>
+        </div>
+
+        <script>
+            const rz125 = document.getElementById("RZ125X");
+            const n125 = document.getElementById("n125");
+            const symjet = document.getElementById("jetx");
+            const gsxs = document.getElementById("gsxs");
+
+                rz125.addEventListener("click", function(){
+                    window.location.href = "https://www.sahibinden.com/ilan/vasita-motosiklet-rks-2024-model-rks-rz-125x-1260850859/detay"
+                })
+
+                n125.addEventListener("click", function(){
+                    window.location.href = "https://www.sahibinden.com/ilan/vasita-motosiklet-bajaj-bati-grouptan-n125-vade-farksiz-baslangic-seviyesi-12-ay-taksit-1271412598/detay"
+                })
+
+                symjet.addEventListener("click", function(){
+                    window.location.href = "https://www.sahibinden.com/ilan/vasita-motosiklet-sym-pesinatsiz-12-ay-taksit-tum-turkiye-teslimat-ucrtsiz-brand-hdye-1190683251/detay"                    
+                })
+
+                gsxs.addEventListener("click", function(){
+                    window.location.href = "https://www.sahibinden.com/ilan/vasita-motosiklet-suzuki-hatasiz-kirmizi-renk-suzuki-gsx-s-125-sifirdan-farksiz-1277316448/detay"
+                })
+
+        </script>
+    </body>
+</html>
